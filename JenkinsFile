@@ -1,2 +1,2 @@
 @Library('shared-pipeline@main') _
-javaSpring()
+javaSpring(namespace: 'jksjv')
