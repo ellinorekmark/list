@@ -16,7 +16,7 @@ List some of the key features of your application:
 - Websockets
 
 ## Language version
-- Java 21
+- Java 25
 
 ## Future Plans
 - More tests, testing, integration tests
