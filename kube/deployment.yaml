@@ -2,6 +2,7 @@ apiVersion: apps/v1
 kind: Deployment
 metadata:
   name: list
+  namespace: jksjv
   labels:
     app: list
 spec:
@@ -19,7 +20,7 @@ spec:
     spec:
       containers:
       - name: list
-        image: localhost:32000/{{IMAGE}}:{{VERSION}}.{{BUILD_NUMBER}}
+        image: 192.168.0.2:5000/{{IMAGE}}:{{VERSION}}.{{BUILD_NUMBER}}
         imagePullPolicy: Always
         ports:
         - containerPort: 8080
